@@ -16,7 +16,7 @@ class MembershipPlan(models.Model):
     @api.constrains('name')
     def check_name(self):
         for rec in self:
-            if not self.name:
+            if not rec.name:
                 raise ValidationError("The Membership Plan name cannot be empty.")
 
     _sql_constraints =[

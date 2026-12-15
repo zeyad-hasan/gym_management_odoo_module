@@ -43,3 +43,6 @@ access_gym_attendance_wizard_line_receptionist,gym.attendance.wizard.line.recept
 
 access_gym_payment_manager,gym.payment.manager,model_gym_payment,gym_management.gym_manager_group,1,1,1,1
 access_gym_payment_receptionist,gym.payment.receptionist,model_gym_payment,gym_management.gym_receptionist_group,1,1,1,0
+
+access_gym_payment_wizard_manager,gym.payment.wizard.manager,model_gym_payment_wizard,gym_management.gym_manager_group,1,1,1,1
+access_gym_payment_wizard_receptionist,gym.payment.wizard.receptionist,model_gym_payment_wizard,gym_management.gym_receptionist_group,1,1,1,0
