@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<odoo>
+
+    <record id="gym_payment_wizard_view_form" model="ir.ui.view">
+        <field name="name">gym.payment.wizard.view.form</field>
+        <field name="model">gym.payment.wizard</field>
+        <field name="arch" type="xml">
+            <form string="">
+                <sheet>
+                    <group>
+                        <group>
+                            <field name="member_id" force_save="1" />
+                            <field name="plan_id" />
+                            <field name="currency_id" invisible="1" />
+                            <field name="amount" />
+
+                        </group>
+                        <group>
+                            <field name="payment_date" />
+                            <field name="membership_start_date" />
+                            <field name="method" />
+                            <field name="note" />
+                        </group>
+                    </group>
+
+                </sheet>
+                <footer>
+                    <button name="action_confirm_payment" string="Confirm Payment" type="object"
+                        class="btn-primary" />
+                    <button string="Cancel" class="btn-secondary" special="cancel" />
+                </footer>
+            </form>
+        </field>
+    </record>
+
+</odoo>

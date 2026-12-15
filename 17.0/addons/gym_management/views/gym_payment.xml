@@ -8,7 +8,12 @@
             <tree string="">
                 <field name="member_id" />
                 <field name="plan_id" />
+                <field name="payment_date" />
+                <field name="membership_start_date" />
                 <field name="method" />
+                <field name="currency_id" column_invisible="1" />
+                <field name="amount" />
+                <field name="state" widget="badge" />
             </tree>
         </field>
     </record>
@@ -18,13 +23,25 @@
         <field name="model">gym.payment</field>
         <field name="arch" type="xml">
             <form string="">
+                <header>
+                    <field name="state" widget="statusbar" />
+                    <button name="action_draft" string="Set to Draft" type="object"
+                        class="btn-primary" />
+                    <button name="action_posted" string="Set to posted" type="object"
+                        class="btn-success" />
+                    <button name="action_cancled" string="Set to cancled" type="object"
+                        class="btn-danger" />
+                </header>
                 <sheet>
                     <group>
                         <field name="member_id" />
                         <field name="plan_id" />
+                        <field name="currency_id" />
                         <field name="amount" />
                         <field name="payment_date" />
+                        <field name="membership_start_date" />
                         <field name="method" />
+                        <field name="note" />
                     </group>
                 </sheet>
             </form>
