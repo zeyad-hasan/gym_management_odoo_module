@@ -25,7 +25,8 @@
                 <field name="image" widget='image' class='oe_avatar' />
                 <header>
                     <field name="state" widget="statusbar" />
-
+                    <button string="Pay / Renew" name="action_open_payment_wizard" type="object"
+                        class="btn-primary" />
                     <button name="action_active" string="Set to Active" type="object"
                         class="btn-success" />
                     <button name="action_expired" string="Set to Expired" type="object"
@@ -42,8 +43,10 @@
                             invisible="state !='frozen'" />
                     </div>
                     <div class="oe_title">
-                        <label for="ref"/>
-                       <h1> <field name="ref" /></h1>
+                        <label for="ref" />
+                        <h1>
+                            <field name="ref" />
+                        </h1>
                     </div>
                     
                     <group>
@@ -58,6 +61,7 @@
                             <field name="active" />
                             <field name="membership_plan_id" />
                             <field name="plan_price" />
+                            <field name="membership_start_date" />
                             <field name="membership_end_date" />
                             <field name="days_remaining" />
                             <field name="remaining_credits" />
@@ -67,6 +71,19 @@
                     <notebook>
                         <page name="classes" string="Classes">
                             <field name="class_ids" />
+                        </page>
+                        <page name="payments" string="Payments">
+                            <field name="payment_ids" readonly="1">
+                                <tree>
+                                    <field name="payment_date" />
+                                    <field name="membership_start_date" />
+                                    <field name="plan_id" />
+                                    <field name="method" />
+                                    <field name="currency_id" column_invisible="1" />
+                                    <field name="amount" />
+                                    <field name="state" widget="badge" />
+                                </tree>
+                            </field>
                         </page>
                     </notebook>
 

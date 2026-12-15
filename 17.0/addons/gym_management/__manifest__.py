@@ -20,6 +20,7 @@
         'wizard/gym_attendance_wizard.xml',
         'views/gym_payment.xml',
         'views/res_partner.xml',
+        'wizard/gym_payment_wizard.xml',
         
     ],
     'application': True,
